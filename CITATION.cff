@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite these supplementary materials and identify the commit used."
+type: dataset
+title: "Young, First-Time B2B Technology Buyers and AI: Survey Evidence and a Proposed Framework"
+authors:
+  - family-names: Yerramsetti
+    given-names: Abhiram
+  - family-names: Fu
+    given-names: Winston
+repository-code: "https://github.com/winstonfu162/b2b-buyer-behavior-ai"
+license: CC-BY-4.0
+keywords:
+  - business-to-business marketing
+  - technology buyers
+  - secondary analysis

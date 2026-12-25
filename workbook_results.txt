@@ -1,0 +1,54 @@
+1. AI use (Figure 2)
+   Gartner               45%  (95% interval 41 to 49%)
+   Responsive            47%  (95% interval 42 to 52%)
+   TrustRadius           63%  (95% interval 61 to 65%)
+   G2, AI search         71%  (95% interval 68 to 74%)
+   Semrush               79%  (95% interval 76 to 82%)
+   G2, buyer behavior    82%  (95% interval 79 to 84%)
+   Forrester             94%  (95% interval 94 to 94%)
+   Supplement: pooled mean 72%, 95% interval 50 to 87%, prediction interval 7 to 99%, I2 99.8%
+   Supplement: I2 with one survey left out, lowest 98.6%
+
+2. Gen Z against all other buyers (Figure 3a): 27 comparisons, 6 hold
+   Say AI had no impact on their buying       gap -17.6 [-24.0, -10.3]  p 0.00000  Holm p 0.0001  holds in 100.0% of draws  HOLDS, down to 90 Gen Z buyers
+   Find AI helpful in the buying process      gap +16.5 [ +8.9, +23.8]  p 0.00001  Holm p 0.0003  holds in 100.0% of draws  HOLDS, down to 98 Gen Z buyers
+   Use AI a lot                               gap  +7.7 [ +3.1, +13.6]  p 0.00023  Holm p 0.0059  holds in  99.8% of draws  HOLDS, down to 135 Gen Z buyers
+   Customer reviews gave confidence           gap +12.1 [ +5.3, +19.4]  p 0.00024  Holm p 0.0059  holds in 100.0% of draws  HOLDS, down to 135 Gen Z buyers
+   Do not use AI at all                       gap -13.2 [-20.4,  -5.6]  p 0.00061  Holm p 0.0140  holds in 100.0% of draws  HOLDS, down to 151 Gen Z buyers
+   Vendor or product website                  gap -12.1 [-18.9,  -4.6]  p 0.00162  Holm p 0.0356  holds in  77.3% of draws  HOLDS, down to 175 Gen Z buyers
+   Trust AI content always or very often      gap  +8.8 [ +2.4, +16.0]  p 0.00590  Holm p 0.1239  holds in   7.8% of draws
+   Transparent pricing from vendors           gap  -8.8 [-16.3,  -1.4]  p 0.01878  Holm p 0.3756  holds in   0.0% of draws
+   Easier ways to organize research           gap  +6.6 [ +0.7, +13.4]  p 0.02597  Holm p 0.4935  holds in   0.0% of draws
+   Existing relationship with the vendor      gap  -7.7 [-13.7,  -0.7]  p 0.03094  Holm p 0.5568  holds in   0.0% of draws
+   Looked at user reviews                     gap  +6.6 [ +0.2, +11.7]  p 0.04208  Holm p 0.7153  holds in   0.0% of draws
+   Own prior experience                       gap  -6.6 [-14.0,  +0.9]  p 0.08685  Holm p 1.0000  holds in   0.0% of draws
+   Free trial or account                      gap  +5.5 [ -1.7, +13.0]  p 0.13751  Holm p 1.0000  holds in   0.0% of draws
+   No contact before they are ready           gap  -5.5 [-12.6,  +2.0]  p 0.15097  Holm p 1.0000  holds in   0.0% of draws
+   Easier return-on-investment figures        gap  +4.4 [ -2.6, +11.8]  p 0.22519  Holm p 1.0000  holds in   0.0% of draws
+   Best price for their needs                 gap  +3.3 [ -4.0,  +9.9]  p 0.36657  Holm p 1.0000  holds in   0.0% of draws
+   Spoke with someone who uses the product    gap  +3.3 [ -4.3, +10.6]  p 0.39079  Holm p 1.0000  holds in   0.0% of draws
+   Recommended by a peer                      gap  +2.2 [ -3.5,  +8.9]  p 0.47593  Holm p 1.0000  holds in   0.0% of draws
+   Product demos                              gap  -2.2 [ -9.6,  +5.3]  p 0.56817  Holm p 1.0000  holds in   0.0% of draws
+   Find AI frustrating                        gap  +1.1 [ -3.1,  +6.7]  p 0.64863  Holm p 1.0000  holds in   0.0% of draws
+   Easier consensus in the buying group       gap  +1.1 [ -3.3,  +6.9]  p 0.66085  Holm p 1.0000  holds in   0.0% of draws
+   Impressive demo                            gap  +1.1 [ -3.5,  +7.0]  p 0.67161  Holm p 1.0000  holds in   0.0% of draws
+   Safest, most trusted option                gap  +1.1 [ -5.7,  +8.5]  p 0.76173  Holm p 1.0000  holds in   0.0% of draws
+   Someone to explain unknown criteria        gap  +1.1 [ -5.8,  +8.5]  p 0.76343  Holm p 1.0000  holds in   0.0% of draws
+   User reviews, picked from a list           gap  +1.1 [ -6.3,  +8.6]  p 0.77514  Holm p 1.0000  holds in   0.0% of draws
+   Easy contact with similar users            gap  +0.0 [ -7.3,  +7.5]  p 1.00000  Holm p 1.0000  holds in   0.0% of draws
+   Less pushy salespeople                     gap  +0.0 [ -6.9,  +7.4]  p 1.00000  Holm p 1.0000  holds in   0.0% of draws
+   Trust in AI with the 20% in the report's text instead of the 22% in its chart: Holm p 0.0084
+
+3. Age gaps published without group sizes (Table 4)
+   Use AI chatbots to evaluate software       under 40 vs over 40          gap +18  h +0.42
+   Find social video helpful when buying      Gen Z vs Boomers             gap +62  h +1.34
+   Find social video helpful when buying      Millennials vs Boomers       gap +52  h +1.12
+   Trust influencers                          Gen Z vs Boomers             gap +15  h +0.53
+   Dissatisfied with the vendor in some way   born after 1980 vs earlier   gap +19  h +0.49
+   Unhappy with the vendor's competence       born after 1980 vs earlier   gap  +6  h +0.19
+   Unhappy with the sales rep relationship    born after 1980 vs earlier   gap  +4  h +0.13
+   Bought mainly through an account rep       born after 1980 vs earlier   gap  -7  h -0.15
+
+4. Familiarity
+   New against identical repeat: gap 61 points, 95% interval 56 to 66
+   Prior category purchases: 8.90 completed, 6.78 stalled or abandoned, 24% fewer (p < .0001 as reported by 6sense)
