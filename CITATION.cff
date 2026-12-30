@@ -7,6 +7,8 @@ authors:
     given-names: Abhiram
   - family-names: Fu
     given-names: Winston
+  - family-names: Remata
+    given-names: Manvik Reddy
 repository-code: "https://github.com/winstonfu162/b2b-buyer-behavior-ai"
 license: CC-BY-4.0
 keywords:
