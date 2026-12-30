@@ -1,7 +1,7 @@
 # Young, First-Time B2B Technology Buyers and AI
 
 *Survey Evidence and a Proposed Framework*  
-Abhiram Yerramsetti and Winston Fu
+Abhiram Yerramsetti, Winston Fu, and Manvik Reddy Remata
 
 This repository contains published survey aggregates, search records and code for comparing technology buyers by age and prior purchasing experience. The available data do not identify buyers who are simultaneously young, new to a category and using AI.
 
